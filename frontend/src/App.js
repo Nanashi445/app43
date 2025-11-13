@@ -19,12 +19,14 @@ import LikedVideos from './pages/LikedVideos';
 import './App.css';
 
 const Layout = ({ children }) => {
+  const { sidebarOpen } = useApp();
+  
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-[#0a0d11] flex flex-col">
       <Header />
       <div className="flex flex-1 pt-[73px]">
         <Sidebar />
-        <main className="flex-1 p-6 transition-all duration-300">
+        <main className={`flex-1 p-6 transition-all duration-300 ${sidebarOpen ? 'ml-64' : 'ml-0'}`}>
           {children}
         </main>
       </div>

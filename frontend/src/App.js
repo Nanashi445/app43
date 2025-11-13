@@ -1,5 +1,6 @@
 import React from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { useApp } from './contexts/AppContext';
 import { AppProvider } from './contexts/AppContext';
 import { Toaster } from './components/ui/toaster';
 import Header from './components/Header';
